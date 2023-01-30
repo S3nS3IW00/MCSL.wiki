@@ -1,1 +1,1 @@
-Welcome to the MCSL wiki!
+Welcome to the mcserverlauncher wiki!

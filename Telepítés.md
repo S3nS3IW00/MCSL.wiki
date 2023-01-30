@@ -1,0 +1,2 @@
+## Leírás
+Az alkalmazás nem igényel telepítést, minden egy fájlban található meg. Mindössze annyit kell tenned, hogy [letöltöd](https://github.com/S3nS3IW00/mcserverlauncher/releases/latest) az alkalmazást, kicsomagolod a .zip fájlt majd elindítod a benne található fájlt. A .zip fájl tartalmazza a [plugint](https://github.com/S3nS3IW00/mcserverlauncher/wiki/Plugin) is, amit nem kell megnyitnod, ez a [távoli szerveri](https://github.com/S3nS3IW00/mcserverlauncher/wiki/T%C3%A1voli-szerver) kapcsolathoz szükséges plugin.

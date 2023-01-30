@@ -1,0 +1,6 @@
+## Leírás
+A helyi szerverek azok a szerverek, melyek az alkalmazással azonos számítógépen találhatóak. Ezeket a szervereket teljes hozzáféréssel kezelheted az alkalmazáson belül. Létrehozhatsz újat, vagy [importálhatod](https://github.com/S3nS3IW00/mcserverlauncher/wiki/Import%C3%A1l%C3%A1s) a már meglévőt. Ha a saját gépeden futtatod a szerveredet, akkor az alkalmazás megfelelő lehet a számodra, hisz az átlátható grafikus felülettel egyszerűbb kezelni a szervert. A helyi szerverre is lehet [távolról csatlakozni](https://github.com/S3nS3IW00/mcserverlauncher/wiki/T%C3%A1voli-szerverre-csatlakoz%C3%A1s), viszont ehhez meg kell nyitni a pluginban beállított portot.
+
+
+## Elérés
+A szerver IP címe alapból 'localhost' vagy '127.0.0.1', a port a beállított érték. A szerver elindítását követően az alkalmazás(, ha engedélyezve van az UPnP) megnyitja a portot így a szerver képes lesz külső csatlakozásokat is fogadni. Ha mégsem éred el a szervert a publikus IP címedről, akkor próbáld meg manuálisan megnyitni a portot.
